@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Khaled Walid | CIB Summer Program</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav id="menu">
+      <a href="index.html" class="bar">Home</a>
+      <a href="smart.html" class="bar">Smart Pencil Case</a>
+      <a href="unity2d.html" class="bar">Unity 2D Shooter</a>
+      <a href="poly.html" class="bar">Polygraph Device</a>
+      <a href="aitictactoe.html" class="bar">AI Tic Tac Toe</a>
+      <a href="cib.html" class="bar">CIB Summer Program</a>
+      <a href="graduation.html" class="bar">Graduation Project</a>
+    </nav>
+
+    <div class="container">
+      <h1>CIB Summer Program 2024</h1>
+
+      <div class="content-container">
+        <div class="text-center mb-4">
+          <img
+            src="cib/sasc.png"
+            alt="SAS Certificate"
+            class="certificate-img"
+          />
+          <img
+            src="cib/linkc.png"
+            alt="LinkedIn Certificate"
+            class="certificate-img"
+          />
+        </div>
+
+        <div class="card">
+          <p>
+            <strong>Completion Email</strong><br /><br />
+            Congratulations on your participation in CIB Summer Program 2024.<br /><br />
+            We are glad to have had you on board this journey and hope this
+            year's content was of great benefit to you.<br /><br />
+            Attached below are your certificates for passing the second week
+            (LinkedIn and CIB).<br />
+            You have now obtained your first and second certificates.<br /><br />
+            Don't forget to share this milestone with your friends, family, and
+            LinkedIn network.<br /><br />
+            <strong>Khaled's Experience</strong><br />
+            I have been proud to be a part of the CIB Summer Program. We learned
+            about data literacy, CV importance, risk management, and how to
+            start your own business.<br /><br />
+            It was an engaging journey full of competitions. Even though the
+            program wasn't directly related to my field, I truly enjoyed the
+            experience.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Competition Video</h3>
+          <p>One of the videos I created for the competition:</p>
+
+          <video id="controls1" autoplay muted>
+            <source src="cib/cibcompvideo.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+
+          <div class="text-center mt-3">
+            <button class="btn btn-secondary" onclick="toggleMute()">
+              Toggle Mute/Unmute
+            </button>
+            <button class="btn btn-primary" id="playPauseButton" onclick="hi()">
+              Play
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function toggleMute() {
+        var video = document.getElementById("controls1");
+        video.muted = !video.muted;
+      }
+
+      function hi() {
+        const video = document.getElementById("controls1");
+        const button = document.getElementById("playPauseButton");
+        if (video.paused) {
+          video.play();
+          button.textContent = "Pause";
+        } else {
+          video.pause();
+          button.textContent = "Play";
+        }
+      }
+    </script>
+  </body>
+</html>

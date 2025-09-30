@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khaled Walid | Graduation Project Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav id="menu" class="navbar">
+      <a href="index.html" class="bar">Home</a>
+      <a href="smart.html" class="bar">Smart Pencil Case</a>
+      <a href="unity2d.html" class="bar">Unity 2D Shooter</a>
+      <a href="poly.html" class="bar">Polygraph Device</a>
+      <a href="aitictactoe.html" class="bar">AI Tic Tac Toe</a>
+      <a href="cib.html" class="bar">CIB Summer Program</a>
+      <a href="graduation.html" class="bar">Graduation Project</a>
+    </nav>
+    <br />
+    <header>
+      <div class="container">
+        <h2>My Graduation Project Portfolio</h2>
+        <h2>
+          Uncover Your True Self: A System for Discovering Personalities and
+          Recommending Videos
+        </h2>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="project-summary">
+        <h3>Project Summary</h3>
+        <p>
+          This project is a web application designed to help users discover
+          their personality, receive personalized video recommendations, and
+          book consultations with professionals. The system is built with a
+          robust backend, a user-friendly interface, and incorporates AI face
+          recognition for authentication. Below is a detailed breakdown of the
+          project's features and technology stack.
+        </p>
+        <div class="image-gallery summary-gallery">
+          <div class="image-item">
+            <img src="6.png" alt="Project Abstract and System Design" />
+            <div class="caption">
+              Project Abstract and High-Level System Design.
+            </div>
+          </div>
+          <div class="image-item">
+            <img src="17.png" alt="Project Technologies and Functionalities" />
+            <div class="caption">
+              Project Functionalities and Technology Stack.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="user-features">
+        <h3>User-Facing Features</h3>
+        <p>
+          The user-facing side of the application is designed to be intuitive
+          and engaging, guiding users through the personality discovery process.
+        </p>
+
+        <h4>User Authentication</h4>
+        <div class="image-gallery">
+          <div class="image-item">
+            <img src="1.png" alt="Login Page with Face Recognition" />
+            <div class="caption">
+              The login page supports both email/password and AI face
+              recognition.
+            </div>
+          </div>
+          <div class="image-item">
+            <img src="4.png" alt="Sign Up Page with Face Recognition" />
+            <div class="caption">
+              The sign-up page for new users, including face recognition setup.
+            </div>
+          </div>
+        </div>
+
+        <h4>Personality Test & Results</h4>
+        <div class="image-gallery">
+          <div class="image-item">
+            <img src="7.png" alt="Personality Test Questions" />
+            <div class="caption">
+              A sample of the personality test questions inspired by Helen
+              Fisher.
+            </div>
+          </div>
+          <div class="image-item">
+            <img src="8.jpg" alt="Personality Test Results" />
+            <div class="caption">
+              The results page showing the personality type and a percentage
+              breakdown.
+            </div>
+          </div>
+        </div>
+
+        <h4>Bookings & AI Chatbot</h4>
+        <div class="image-gallery">
+          <div class="image-item">
+            <img src="10.png" alt="Bookings List" />
+            <div class="caption">
+              The bookings page, where users can create new consultations.
+            </div>
+          </div>
+          <div class="image-item">
+            <img src="11.png" alt="Book a Call" />
+            <div class="caption">
+              Booking form for scheduling a call with a professional.
+            </div>
+          </div>
+          <div class="image-item">
+            <img src="9.png" alt="AI Chatbot Interface" />
+            <div class="caption">
+              The AI Chatbot interface for answering personality-related
+              queries.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="admin-panel">
+        <h3>Admin Panel Features</h3>
+        <p>
+          The administrative panel allows for full management of the
+          application, ensuring data integrity and content control.
+        </p>
+
+        <div class="image-gallery">
+          <div class="image-item">
+            <img src="13.png" alt="Admin Dashboard" />
+            <div class="caption">Welcome to the Admin Dashboard.</div>
+          </div>
+          <div class="image-item">
+            <img src="15.png" alt="Manage Users" />
+            <div class="caption">
+              Manage Users: An admin can view, delete, or promote users.
+            </div>
+          </div>
+          <div class="image-item">
+            <img src="14.png" alt="Manage Bookings" />
+            <div class="caption">
+              Manage Bookings: The admin can oversee all scheduled
+              consultations.
+            </div>
+          </div>
+          <div class="image-item">
+            <img src="16.png" alt="Manage Recommended Videos" />
+            <div class="caption">
+              Manage Recommended Videos: The admin can add, edit, or delete
+              videos for each personality type.
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="myModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" />
+      <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+<script>
+  // Get the modal
+  var modal = document.getElementById("myModal");
+
+  // Get the image and insert it inside the modal
+  var modalImg = document.getElementById("img01");
+  var captionText = document.getElementById("caption");
+  var images = document.querySelectorAll(".image-gallery img");
+
+  images.forEach((img) => {
+    img.onclick = function () {
+      modal.style.display = "block";
+      modalImg.src = this.src;
+      captionText.innerHTML =
+        this.parentElement.querySelector(".caption").innerHTML;
+    };
+  });
+
+  // Get the <span> element that closes the modal
+  var span = document.getElementsByClassName("close")[0];
+
+  // When the user clicks on <span> (x), close the modal
+  span.onclick = function () {
+    modal.style.display = "none";
+  };
+
+  // Also close the modal when clicking outside the image
+  window.onclick = function (event) {
+    if (event.target == modal) {
+      modal.style.display = "none";
+    }
+  };
+</script>

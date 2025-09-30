@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Khaled Walid | AI Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="dark-bg">
+    <nav id="menu">
+      <a href="index.html" class="bar">Home</a>
+      <a href="smart.html" class="bar">Smart Pencil Case</a>
+      <a href="unity2d.html" class="bar">Unity 2D Shooter</a>
+      <a href="poly.html" class="bar">Polygraph Device</a>
+      <a href="aitictactoe.html" class="bar">AI Tic Tac Toe</a>
+      <a href="cib.html" class="bar">CIB Summer Program</a>
+      <a href="graduation.html" class="bar">Graduation Project</a>
+    </nav>
+
+    <div class="container">
+      <h1>AI Tic Tac Toe Game</h1>
+
+      <div class="text-center mb-4">
+        <a href="ai_project.docx" download class="btn btn-success mr-2"
+          >Download Document</a
+        >
+        <a href="ai_project.pptx" download class="btn btn-secondary"
+          >Download PowerPoint</a
+        >
+      </div>
+
+      <div class="content-container">
+        <div class="text-center">
+          <!-- Video -->
+          <video id="ticVideo" autoplay loop muted playsinline>
+            <source src="0707.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+
+          <!-- Button -->
+          <button id="toggleButton" class="btn mt-3">Show Description</button>
+
+          <!-- Description (hidden by default) -->
+          <div id="ticDescription" class="card hidden">
+            <h3>What is Tic Tac Toe?</h3>
+            <p>
+              Tic Tac Toe is a strategic 2-player game played on a 3×3 grid.
+              Players take turns marking X or O in empty squares. The first to
+              align 3 of their marks horizontally, vertically, or diagonally
+              wins. This version uses AI to play against you.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document
+        .getElementById("toggleButton")
+        .addEventListener("click", function () {
+          const video = document.getElementById("ticVideo");
+          const desc = document.getElementById("ticDescription");
+
+          const showingVideo = !video.classList.contains("hidden");
+
+          video.classList.toggle("hidden", showingVideo);
+          desc.classList.toggle("hidden", !showingVideo);
+
+          // Update button text
+          this.textContent = showingVideo ? "Show Video" : "Show Description";
+
+          if (!showingVideo) {
+            video.play();
+          } else {
+            video.pause();
+          }
+        });
+    </script>
+  </body>
+</html>

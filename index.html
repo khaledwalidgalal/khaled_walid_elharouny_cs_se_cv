@@ -1,0 +1,91 @@
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const downloadLink = document.getElementById("downloadLink");
+    if (downloadLink) {
+      downloadLink.addEventListener("click", function (e) {
+        e.preventDefault();
+        const link = document.createElement("a");
+        link.href = "Professional CV.pdf";
+        link.download = "Professional CV.pdf";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      });
+    }
+  });
+</script>
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>khaled walid home Page</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav id="menu">
+      <a href="index.html" class="bar">Home</a>
+      <a href="smart.html" class="bar">Smart Pencil Case</a>
+      <a href="unity2d.html" class="bar">Unity 2D Shooter</a>
+      <a href="poly.html" class="bar">Polygraph Device</a>
+      <a href="aitictactoe.html" class="bar">AI Tic Tac Toe</a>
+      <a href="cib.html" class="bar">CIB Summer Program</a>
+      <a href="graduation.html" class="bar">Graduation Project</a>
+    </nav>
+
+    <main class="homepage-main">
+      <!-- Surrounding Images -->
+      <div class="floating-images">
+        <img src="1.png" class="floating-img img-1" alt="Project Image" />
+        <img src="2.png" class="floating-img img-2" alt="Project Image" />
+        <img src="3.png" class="floating-img img-3" alt="Project Image" />
+        <img src="4.png" class="floating-img img-4" alt="Project Image" />
+        <img src="5.png" class="floating-img img-5" alt="Project Image" />
+        <img src="6.png" class="floating-img img-6" alt="Project Image" />
+        <img src="7.png" class="floating-img img-7" alt="Project Image" />
+        <img src="8.png" class="floating-img img-8" alt="Project Image" />
+      </div>
+
+      <!-- Central Content -->
+      <div class="hero-container">
+        <div class="profile-section">
+          <div class="profile-image-wrapper">
+            <img
+              src="picprofile.jpg"
+              alt="Khaled Walid"
+              class="profile-image"
+            />
+          </div>
+
+          <div class="profile-content">
+            <p class="greeting">HELLO!</p>
+            <h1 class="name">I Am Khaled Walid</h1>
+            <div class="profile-details">
+              <p class="detail">
+                Computer Science - Software Engineering Student
+              </p>
+              <p class="detail">Age: 21 • British University in Egypt</p>
+              <p class="detail">Cornell School Graduate • GPA: 101</p>
+            </div>
+
+            <div class="cta-section">
+              <a
+                href="Professional CV.pdf"
+                id="downloadLink"
+                class="btn btn-primary"
+              >
+                📄 Download My CV
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
